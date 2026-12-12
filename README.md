@@ -1,5 +1,10 @@
 # SweetCherry
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
+  <img alt="SweetCherry — Decision support for Moroccan cherry growers" src="docs/assets/banner-light.svg" />
+</picture>
+
 Decision support for cherry growers in the Fès-Meknès region of Morocco.
 
 SweetCherry is a web platform for cherry growers in Sefrou, Azrou, Ifrane, El Hajeb and Taounate. Growers use it to follow expected cherry prices and the weather in their zone, and to get an agronomist's opinion on photos of affected leaves and fruit.

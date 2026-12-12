@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" fill="none">
+  <defs>
+    <pattern id="bp-b-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e4e9f2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="262" rx="14" fill="#ffffff" stroke="#d8dfe9" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="260" rx="13" fill="url(#bp-b-light)" opacity="0.5"/>
+
+  <!-- Top header -->
+  <rect x="40" y="24" width="12" height="12" rx="2.5" fill="#ff4b26"/>
+  <text x="62" y="35" font-size="20" font-weight="600" letter-spacing="-0.015em" fill="#101828">SweetCherry</text>
+
+  <text x="1008" y="34" font-size="12.5" font-weight="600" fill="#656f84" text-anchor="end">14 Cloud Functions · 58 emulator CI tests</text>
+  <rect x="1024" y="18" width="136" height="24" rx="6" fill="#fff0eb"/>
+  <circle cx="1037" cy="30" r="3.5" fill="#ce3818"/>
+  <text x="1048" y="34" font-size="12" font-weight="600" fill="#ce3818">Field deployment</text>
+
+  <text x="40" y="64" font-size="13.5" font-weight="400" fill="#475467">Decision support for Moroccan cherry growers across five Fès-Meknès zones — piloted with SPP-C (~70 farmers, 12 experts).</text>
+  <rect x="40" y="79" width="420" height="2" rx="1" fill="#ff4b26"/>
+
+  <!-- Flow well -->
+  <rect x="36" y="98" width="1128" height="142" rx="10" fill="#f6f8fb" stroke="#d8dfe9" stroke-width="1"/>
+  <rect x="57" y="120" width="198" height="88" rx="8" fill="#ffffff" stroke="#c5cddb" stroke-width="1"/><circle cx="73" cy="143" r="3.5" fill="#ce3818"/><text x="84" y="147" font-size="13" font-weight="600" fill="#101828">1. Field intake</text><text x="71" y="170" font-size="11.5" font-weight="400" fill="#475467">Grower phone photos</text><text x="71" y="188" font-size="11.5" font-weight="400" fill="#656f84">5 zones + daily weather</text><line x1="259" y1="164" x2="270" y2="164" stroke="#8a95ab" stroke-width="1.6"/><polygon points="270,160 276,164 270,168" fill="#8a95ab"/><rect x="279" y="120" width="198" height="88" rx="8" fill="#ffffff" stroke="#c5cddb" stroke-width="1"/><circle cx="295" cy="143" r="3.5" fill="#6b4de6"/><text x="306" y="147" font-size="13" font-weight="600" fill="#101828">2. Vision &amp; loop</text><text x="293" y="170" font-size="11.5" font-weight="400" fill="#475467">MobileNetV2 classifier</text><text x="293" y="188" font-size="11.5" font-weight="400" fill="#656f84">Agronomist review queue</text><line x1="481" y1="164" x2="492" y2="164" stroke="#8a95ab" stroke-width="1.6"/><polygon points="492,160 498,164 492,168" fill="#8a95ab"/><rect x="501" y="120" width="198" height="88" rx="8" fill="#ffffff" stroke="#c5cddb" stroke-width="1"/><circle cx="517" cy="143" r="3.5" fill="#2067dd"/><text x="528" y="147" font-size="13" font-weight="600" fill="#101828">3. Price outlook</text><text x="515" y="170" font-size="11.5" font-weight="400" fill="#475467">1–8 week P10–P90</text><text x="515" y="188" font-size="11.5" font-weight="400" fill="#656f84">LightGBM quantile models</text><line x1="703" y1="164" x2="714" y2="164" stroke="#8a95ab" stroke-width="1.6"/><polygon points="714,160 720,164 714,168" fill="#8a95ab"/><rect x="723" y="120" width="198" height="88" rx="8" fill="#ffffff" stroke="#c5cddb" stroke-width="1"/><circle cx="739" cy="143" r="3.5" fill="#6b4de6"/><text x="750" y="147" font-size="13" font-weight="600" fill="#101828">4. Briefings &amp; TTS</text><text x="737" y="170" font-size="11.5" font-weight="400" fill="#475467">Fine-tuned Arabic LLM</text><text x="737" y="188" font-size="11.5" font-weight="400" fill="#656f84">Firestore 24h cache lock</text><line x1="925" y1="164" x2="936" y2="164" stroke="#8a95ab" stroke-width="1.6"/><polygon points="936,160 942,164 936,168" fill="#8a95ab"/><rect x="945" y="120" width="198" height="88" rx="8" fill="#ffffff" stroke="#c5cddb" stroke-width="1"/><circle cx="961" cy="143" r="3.5" fill="#0a7e54"/><text x="972" y="147" font-size="13" font-weight="600" fill="#101828">5. Access control</text><text x="959" y="170" font-size="11.5" font-weight="400" fill="#475467">React + Tailwind CSS</text><text x="959" y="188" font-size="11.5" font-weight="400" fill="#656f84">Role-based Firestore rules</text>
+  <path d="M 1034 210 L 1034 224 L 378 224 L 378 212" fill="none" stroke="#ce3818" stroke-width="1.3" stroke-dasharray="4 4"/><polygon points="374,214 378,208 382,214" fill="#ce3818"/><rect x="520" y="214" width="394" height="18" rx="4" fill="#f6f8fb"/><text x="717" y="227" font-size="11" font-weight="500" fill="#ce3818" text-anchor="middle">Expert corrections retrain classifier &amp; refine LLM briefings</text>
+</svg>
